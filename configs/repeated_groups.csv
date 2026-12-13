@@ -1,0 +1,3 @@
+group_id,corpus,folder,type,n_blocks,members,keep
+G01,terragoat_aws,.,aws_rds_cluster,4,rds.tf:aws_rds_cluster.app3-rds-cluster; rds.tf:aws_rds_cluster.app4-rds-cluster; rds.tf:aws_rds_cluster.app5-rds-cluster; rds.tf:aws_rds_cluster.app6-rds-cluster,yes
+G02,terragoat_aws,.,aws_rds_cluster,3,rds.tf:aws_rds_cluster.app7-rds-cluster; rds.tf:aws_rds_cluster.app8-rds-cluster; rds.tf:aws_rds_cluster.app9-rds-cluster,yes

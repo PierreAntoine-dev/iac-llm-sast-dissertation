@@ -1,0 +1,24 @@
+{
+  "corpora": {
+    "terragoat_aws": {
+      "url": "https://github.com/bridgecrewio/terragoat.git",
+      "commit": "729f8da62c6a85ce4af5ad3d123de97776d954c4",
+      "subdir": "terraform/aws",
+      "include": "*.tf"
+    },
+    "sadcloud": {
+      "url": "https://github.com/nccgroup/sadcloud.git",
+      "commit": "f538652921a7f3e8e25c0afaecad2d4382f8b21e",
+      "subdir": ".",
+      "include": "*.tf",
+      "scan_subdir": "sadcloud",
+      "var_file": "configs/sadcloud.tfvars"
+    },
+    "cloudgoat_dev": {
+      "url": "https://github.com/RhinoSecurityLabs/cloudgoat.git",
+      "commit": "63c65bd26edc6919499adfa20b176c450e35c33c",
+      "subdir": "cloudgoat/scenarios/aws",
+      "include": "*.tf"
+    }
+  }
+}

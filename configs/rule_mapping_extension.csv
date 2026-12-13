@@ -1,0 +1,9 @@
+tool,rule_id,category,verdet_ref,reason
+checkov,CKV_AWS_286,access_policy,CKV_AWS_110,Same wording as CKV_AWS_110 (privilege escalation) it applies to IAM policy resources instead of aws_iam_policy_document
+checkov,CKV_AWS_287,access_policy,CKV_AWS_107,Same wording as CKV_AWS_107 (credentials exposure) it applies to IAM policy resources instead of aws_iam_policy_document
+checkov,CKV_AWS_288,access_policy,CKV_AWS_108,Same wording as CKV_AWS_108 (data exfiltration) it applies to IAM policy resources instead of aws_iam_policy_document
+checkov,CKV_AWS_290,access_policy,CKV_AWS_111,Same wording as CKV_AWS_111 (write access without constraints) it applies to IAM policy resources instead of aws_iam_policy_document
+trivy,AWS-0143,access_policy,CKV_AWS_40,Same requirement as CKV_AWS_40 (IAM policies attached to groups or roles only) in Trivy
+checkov,CKV_SECRET_2,hardcoded_secret,CKV_AWS_41,Hard-coded AWS access key detected by the Checkov secrets framework
+trivy,aws-access-key-id,hardcoded_secret,CKV_AWS_41,Hard-coded AWS access key ID detected by the Trivy secret scanner
+trivy,aws-secret-access-key,hardcoded_secret,CKV_AWS_41,Hard-coded AWS secret access key detected by the Trivy secret scanner

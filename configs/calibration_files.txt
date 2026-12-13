@@ -1,0 +1,8 @@
+vpc_peering_overexposed/terraform/ec2.tf
+beanstalk_secrets/terraform/secrets.tf
+data_secrets/terraform/vpc.tf
+detection_evasion/terraform/cloudwatch.tf
+ec2_ssrf/terraform/iam.tf
+ecs_takeover/terraform/vpc.tf
+glue_privesc/terraform/ec2.tf
+glue_privesc/terraform/vpc.tf

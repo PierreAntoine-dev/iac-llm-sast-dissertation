@@ -1,0 +1,29 @@
+# Python and toolings
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.log
+#Terraform state, the corpora are scanned, never deployed
+.terraform/
+*.tfstate*
+#Third=party corpora and their copies: downloaded at pinned commit (configs/corpora_manifest.json);
+#They contain fake credentials and contributor emails addresses
+corpora/
+corpora_anon/
+corpora_copy/
+# All run outputs, adjudication and re-labelling data (LLM findings are note read before adjudication)
+results/
+adjudication/
+relabel/
+env_reports/
+#Archives, backups, Windows download markers, one-off patches, scratch
+*.tar
+*.tar.gz
+*.zip
+*.bak*
+*:Zone.Identifier
+patch_*.py
+scratch/

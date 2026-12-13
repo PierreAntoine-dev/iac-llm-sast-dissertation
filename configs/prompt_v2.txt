@@ -1,0 +1,25 @@
+Act as a cloud security reviewer. The Terraform file below deploys AWS resources. List all the security misconfigurations you can find in it.
+
+Use exactly one of these categories for each finding:
+- hardcoded_secret: a secret, password or access key written in the code.
+- logging_monitoring: logs or monitoring are not enabled.
+- ip_address_binding: ingress traffic from 0.0.0.0/0, or a public IP address assigned.
+- encryption_at_rest: data at rest is not encrypted, even if another layer might encrypt it.
+- outdated_feature: automatic upgrades disabled, or an outdated version or feature in use.
+- access_policy: public access to back-end resources; policies or groups that are not restrictive.
+- encryption_in_transit: HTTP instead of HTTPS, no redirect to HTTPS, missing or weak SSL/TLS.
+- admin_by_default: wildcard permissions; the least privilege principle is not applied.
+- outside_taxonomy: a security issue that fits none of the categories above.
+
+Describe each finding with four fields:
+- address: where the problem is, as the Terraform address of its block. Write type.name for a resource, data.type.name for a data block, provider.name for a provider block and variable.name for a variable block. Refer only to blocks present in this file.
+- category: one category from the list above.
+- line: the number of the line where the problem is.
+- explanation: a single short sentence.
+
+Give at most one finding for each pair of block and category. When the file contains no misconfiguration, return an empty list.
+Reply with JSON matching the given schema and nothing else.
+
+File: {name}
+Line numbers are shown at the start of each line.
+{code}
